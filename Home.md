@@ -124,3 +124,43 @@ for (i = 0; i < acc.length; i++) {  acc[i].onclick = function() {this.classList.
 		</html>
 	</xsl:template>
 </xsl:stylesheet>
+
+
+
+
+<!-- Master.xslt -->
+<xsl:stylesheet
+    version="1.0"
+    xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+> 
+ 
+    <xsl:variable name="dbName" select="'MovieStarAddressesInHollywood'" />
+ 
+    <xsl:template match="/">
+        <!-- do stuff -->
+ 
+        <!-- Call included template -->
+        <xsl:call-template name="GetNumberOfRowsInTable">
+            <xsl:with-param name="db" select="$dbName" />
+        </xsl:call-template>
+    </xsl:template>
+ 
+    <xsl:include href="Helper.xslt" />
+ 
+</xsl:stylesheet>
+ 
+ 
+<!-- Helper.xslt -->
+<xsl:stylesheet
+    version="1.0"
+    xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+> 
+ 
+    <xsl:template name="GetNumberOfRowsInTable">
+        <xsl:param name="db" />
+ 
+        <!-- do stuff -->
+ 
+    </xsl:template>
+ 
+</xsl:stylesheet>
