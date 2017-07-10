@@ -164,3 +164,7 @@ for (i = 0; i < acc.length; i++) {  acc[i].onclick = function() {this.classList.
     </xsl:template>
  
 </xsl:stylesheet>
+
+
+
+translate(/inteflow/service/application/securities/security/details/property/address/tx_street,'abcdefghijklmnopqrstuvwxyz','ABCDEFGHIJKLMNOPQRSTUVWXYZ')
